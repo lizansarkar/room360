@@ -1,24 +1,88 @@
-import { Link } from 'react-router'
-import Button from '../components/ui/Button'
+import { Link } from "react-router-dom";
+import Button from "../components/ui/Button";
+import { categories } from "../data/rooms";
 
-function Home() {
+export default function Home() {
   return (
-    <section className="flex flex-1 flex-col items-center justify-center px-4 py-12 sm:py-16">
-      <h1 className="text-center text-3xl font-bold text-primary sm:text-4xl">
-        Room360 App Started
-      </h1>
-      <p className="mt-4 max-w-md text-center text-base text-secondary/80">
-        Mobile-first foundation is ready. Open the 360&deg; room to explore the panorama viewer.
-      </p>
-      <div className="mt-8">
-        <Link to="/room/1">
-          <Button variant="primary" size="lg">
-            View 360 Room
+    <section className="flex flex-1 flex-col items-center justify-center px-4 py-12 sm:py-20">
+      {/* Hero Section */}
+      <div className="text-center mb-12 max-w-2xl">
+        <h1 className="text-4xl sm:text-5xl font-bold text-primary mb-4">
+          Room360
+        </h1>
+        <p className="text-lg text-secondary mb-2">
+          Immersive 360° Panoramic Room Explorer
+        </p>
+        <p className="text-base text-gray-600">
+          Step into stunning virtual spaces. Explore flats, hotels, and rooms
+          with interactive panoramic views.
+        </p>
+      </div>
+
+      {/* CTA Button */}
+      <div className="mb-12">
+        <Link to="/rooms">
+          <Button variant="primary" size="lg" className="gap-2">
+            📷 Explore Spaces
           </Button>
         </Link>
       </div>
-    </section>
-  )
-}
 
-export default Home
+      {/* Category Preview */}
+      <div className="w-full max-w-2xl mb-8">
+        <p className="text-center text-secondary mb-6 font-semibold">
+          Browse by Category
+        </p>
+        <div className="grid grid-cols-3 gap-4">
+          {categories.map((cat) => (
+            <Link key={cat.id} to={`/category/${cat.id}`} className="group">
+              <div className="bg-base-100 border border-base-200 rounded-lg p-4 text-center hover:border-primary hover:bg-primary/5 transition cursor-pointer">
+                <div className="text-3xl mb-2">{cat.icon}</div>
+                <div className="font-semibold text-sm text-primary group-hover:underline">
+                  {cat.label}
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+
+      {/* Features */}
+      <div className="w-full flex justify-center">
+        <div className="w-full max-w-2xl bg-base-100 rounded-lg p-6 sm:p-8 border border-base-200 text-center">
+          <h2 className="font-bold text-lg text-primary mb-4">Why Room360?</h2>
+
+          <ul className="space-y-3 inline-flex flex-col items-center">
+            <li className="flex gap-3">
+              <span className="text-primary font-bold">✓</span>
+              <span className="text-sm">
+                Fully immersive 360° panoramic views
+              </span>
+            </li>
+
+            <li className="flex gap-3">
+              <span className="text-primary font-bold">✓</span>
+              <span className="text-sm">
+                Smooth navigation on desktop & mobile
+              </span>
+            </li>
+
+            <li className="flex gap-3">
+              <span className="text-primary font-bold">✓</span>
+              <span className="text-sm">
+                Fullscreen support for complete immersion
+              </span>
+            </li>
+
+            <li className="flex gap-3">
+              <span className="text-primary font-bold">✓</span>
+              <span className="text-sm">
+                Curated collection of professional spaces
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
