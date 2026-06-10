@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import Button from "../components/ui/Button";
 import { categories } from "../data/rooms";
 
@@ -8,14 +8,14 @@ export default function Home() {
       {/* Hero Section */}
       <div className="text-center mb-12 max-w-2xl">
         <h1 className="text-4xl sm:text-5xl font-bold text-primary mb-4">
-          Room360
+          Hotel 360
         </h1>
         <p className="text-lg text-secondary mb-2">
-          Immersive 360° Panoramic Room Explorer
+          Premium hotel virtual tour experience
         </p>
         <p className="text-base text-gray-600">
-          Step into stunning virtual spaces. Explore flats, hotels, and rooms
-          with interactive panoramic views.
+          Explore a seamless hotel journey across exterior, lobby, and premium
+          suites in 360°.
         </p>
       </div>
 
@@ -50,7 +50,7 @@ export default function Home() {
       {/* Features */}
       <div className="w-full flex justify-center">
         <div className="w-full max-w-2xl bg-base-100 rounded-lg p-6 sm:p-8 border border-base-200 text-center">
-          <h2 className="font-bold text-lg text-primary mb-4">Why Room360?</h2>
+          <h2 className="font-bold text-lg text-primary mb-4">Why Hotel360?</h2>
 
           <ul className="space-y-3 inline-flex flex-col items-center">
             <li className="flex gap-3">

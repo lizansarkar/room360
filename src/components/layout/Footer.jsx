@@ -3,11 +3,12 @@ function Footer() {
     <footer className="footer footer-center bg-base-100 border-t border-base-200 p-4 text-secondary">
       <aside>
         <p className="text-sm">
-          &copy; {new Date().getFullYear()} Room360. Mobile-first 360&deg; room viewing.
+          &copy; {new Date().getFullYear()} Hotel360. Premium hotel 360°
+          experiences.
         </p>
       </aside>
     </footer>
-  )
+  );
 }
 
-export default Footer
+export default Footer;

@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import RoomCard from "../components/ui/RoomCard";
 import { rooms, categories, getCategoryLabel } from "../data/rooms";
 

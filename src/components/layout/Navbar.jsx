@@ -1,4 +1,4 @@
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router";
 
 export default function Navbar() {
   const linkClass = ({ isActive }) =>
@@ -15,7 +15,7 @@ export default function Navbar() {
           to="/"
           className="text-lg font-semibold text-primary hover:opacity-75 transition"
         >
-          🏠 Room360
+          Hotel360
         </Link>
       </div>
       <nav className="flex-none">

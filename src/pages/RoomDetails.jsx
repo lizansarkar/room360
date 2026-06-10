@@ -1,4 +1,4 @@
-import { useParams, Link, Navigate } from "react-router-dom";
+import { useParams, Link, Navigate } from "react-router";
 import PanoramaViewer from "../components/viewer/PanoramaViewer";
 import { getRoomById } from "../data/rooms";
 import Button from "../components/ui/Button";
