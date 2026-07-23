@@ -18,10 +18,15 @@ export default function RoomCard({ room }) {
         <p className="text-sm text-secondary mb-2">📍 {room.location}</p>
         <p className="text-sm text-gray-600 line-clamp-2">{room.description}</p>
 
-        <div className="card-actions justify-end mt-4">
-          <Link to={`/room/${room.id}`} className="w-full">
-            <Button variant="primary" size="sm" className="w-full">
+        <div className="card-actions justify-end mt-4 gap-2">
+          <Link to={`/room/${room.id}`} className="flex-1">
+            <Button variant="outline" size="sm" className="w-full">
               View 360°
+            </Button>
+          </Link>
+          <Link to={`/room/${room.id}/tour`} className="flex-1">
+            <Button variant="primary" size="sm" className="w-full">
+              Tour 360°
             </Button>
           </Link>
         </div>

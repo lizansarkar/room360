@@ -19,11 +19,16 @@ export default function Home() {
         </p>
       </div>
 
-      {/* CTA Button */}
-      <div className="mb-12">
+      {/* CTA Buttons */}
+      <div className="mb-12 flex flex-col sm:flex-row gap-4">
         <Link to="/rooms">
           <Button variant="primary" size="lg" className="gap-2">
-            📷 Explore Spaces
+            Explore Spaces
+          </Button>
+        </Link>
+        <Link to="/tour">
+          <Button variant="accent" size="lg" className="gap-2">
+            Start Hotel Tour
           </Button>
         </Link>
       </div>
@@ -57,6 +62,13 @@ export default function Home() {
               <span className="text-primary font-bold">✓</span>
               <span className="text-sm">
                 Fully immersive 360° panoramic views
+              </span>
+            </li>
+
+            <li className="flex gap-3">
+              <span className="text-primary font-bold">✓</span>
+              <span className="text-sm">
+                Interactive room tours with hotspots
               </span>
             </li>
 

@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import RoomCard from "../components/ui/RoomCard";
-import { rooms, categories, getCategoryLabel } from "../data/rooms";
+import { rooms, categories } from "../data/rooms";
 
 export default function RoomsList() {
   return (

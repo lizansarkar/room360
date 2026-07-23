@@ -36,6 +36,13 @@ export default function RoomDetails() {
 
         {/* Actions */}
         <div className="flex gap-3 mt-4">
+          <Link to={`/room/${room.id}/tour`} className="flex-1">
+            <Button variant="primary" size="md" className="w-full">
+              🎯 Start 360° Tour
+            </Button>
+          </Link>
+        </div>
+        <div className="flex gap-3 mt-3">
           <Link to="/rooms" className="flex-1">
             <Button variant="outline" size="md" className="w-full">
               ← Back

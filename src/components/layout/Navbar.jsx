@@ -30,14 +30,14 @@ export default function Navbar() {
               Rooms
             </NavLink>
           </li>
-          <li className="hidden sm:block">
-            <NavLink to="/category/flat" className={linkClass}>
-              Flats
+          <li>
+            <NavLink to="/tour" className={linkClass}>
+              Hotel Tour
             </NavLink>
           </li>
           <li className="hidden sm:block">
-            <NavLink to="/category/hotel" className={linkClass}>
-              Hotels
+            <NavLink to="/category/flat" className={linkClass}>
+              Flats
             </NavLink>
           </li>
         </ul>
