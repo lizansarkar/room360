@@ -11,7 +11,6 @@ A 360° panoramic room and hotel virtual tour application built with React and V
 - Category-based room browsing (Flat, Hotel, Room)
 - Hotel walkthrough tour (Exterior → Lobby → Deluxe → Premium Suite)
 - Responsive design for mobile, tablet, and desktop
-- Data-driven architecture — easy to add new rooms and scenes
 
 ## Tech Stack
 
