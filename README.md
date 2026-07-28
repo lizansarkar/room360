@@ -137,7 +137,3 @@ Each room in `src/data/rooms.js` includes:
 ### Adding a Room
 
 Add an object to the `rooms` array in `src/data/rooms.js` following the structure above. The `tourScenes` array is optional — rooms without it will still display in the gallery.
-
-## License
-
-MIT
