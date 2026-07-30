@@ -1,6 +1,6 @@
+import { useEffect } from "react";
 import { Link, useParams, Navigate } from "react-router";
 import RoomCard from "../components/ui/RoomCard";
-import HotelTour from "./HotelTour";
 import {
   getRoomsByCategory,
   getCategoryLabel,
@@ -10,12 +10,14 @@ import {
 export default function CategoryView() {
   const { type } = useParams();
 
-  if (type?.toLowerCase() === "hotel") {
-    return <HotelTour />;
-  }
-
   const rooms = getRoomsByCategory(type);
   const categoryLabel = getCategoryLabel(type);
+
+  useEffect(() => {
+    if (categoryLabel) {
+      document.title = `${categoryLabel} Spaces — Hotel360`;
+    }
+  }, [categoryLabel]);
 
   // Check if category exists
   const validCategory = categories.some(

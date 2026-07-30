@@ -22,8 +22,6 @@ A 360° panoramic room and hotel virtual tour application built with React and V
 | Tailwind CSS 4 | Utility-first styling |
 | DaisyUI 5 | Component library |
 | Photo Sphere Viewer 4 | 360° panoramic rendering |
-| GSAP | Animation |
-| Swiper | Carousel/slider |
 
 ## Getting Started
 
@@ -68,8 +66,7 @@ room360/
 │   │   │   └── Footer.jsx      # Site footer
 │   │   ├── ui/
 │   │   │   ├── Button.jsx      # Reusable button component
-│   │   │   ├── RoomCard.jsx    # Room preview card
-│   │   │   └── Loader.jsx      # Loading spinner
+│   │   │   └── RoomCard.jsx    # Room preview card
 │   │   ├── viewer/
 │   │   │   ├── Viewer360.jsx   # 360° viewer with hotspots
 │   │   │   └── PanoramaViewer.jsx  # Single panorama viewer

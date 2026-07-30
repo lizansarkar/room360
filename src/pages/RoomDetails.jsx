@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useParams, Link, Navigate } from "react-router";
 import PanoramaViewer from "../components/viewer/PanoramaViewer";
 import { getRoomById } from "../data/rooms";
@@ -6,6 +7,12 @@ import Button from "../components/ui/Button";
 export default function RoomDetails() {
   const { id } = useParams();
   const room = getRoomById(id);
+
+  useEffect(() => {
+    if (room) {
+      document.title = `${room.title} — Hotel360`;
+    }
+  }, [room]);
 
   // Redirect to rooms if room not found
   if (!room) {

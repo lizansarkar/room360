@@ -25,8 +25,6 @@ export default function Viewer360({ scene, onHotspotClick }) {
       defaultZoomLvl: 0,
       minFov: 35,
       maxFov: 90,
-    //   autorotateDelay: 3000,
-    //   autorotateSpeed: "2rpm",
       loadingTxt: "Loading hotel scene...",
     });
 

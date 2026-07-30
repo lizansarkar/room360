@@ -1,4 +1,4 @@
-import { useMemo, useState, useCallback } from "react";
+import { useEffect, useMemo, useState, useCallback } from "react";
 import { useParams, Link, Navigate } from "react-router";
 import { getRoomById, getRoomTourScenes } from "../data/rooms";
 import Viewer360 from "../components/viewer/Viewer360";
@@ -9,6 +9,12 @@ export default function Room360Tour() {
   const { id } = useParams();
   const room = getRoomById(id);
   const scenes = getRoomTourScenes(id);
+
+  useEffect(() => {
+    if (room) {
+      document.title = `${room.title} Tour — Hotel360`;
+    }
+  }, [room]);
 
   const [currentSceneId, setCurrentSceneId] = useState(scenes[0]?.id || "");
   const [isFullscreen, setIsFullscreen] = useState(false);

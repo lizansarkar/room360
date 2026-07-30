@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
 import { sceneList } from "../data/scenes";
 import Viewer360 from "../components/viewer/Viewer360";
@@ -7,6 +7,10 @@ import Button from "../components/ui/Button";
 
 export default function HotelTour() {
   const [currentSceneId, setCurrentSceneId] = useState("outside");
+
+  useEffect(() => {
+    document.title = "Hotel 360° Tour — Hotel360";
+  }, []);
 
   const currentScene = useMemo(
     () =>

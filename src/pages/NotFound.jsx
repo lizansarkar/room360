@@ -1,7 +1,12 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router'
 import Button from '../components/ui/Button'
 
 function NotFound() {
+  useEffect(() => {
+    document.title = '404 Not Found — Hotel360'
+  }, [])
+
   return (
     <section className="flex flex-1 flex-col items-center justify-center px-4 py-12">
       <h1 className="text-6xl font-bold text-primary">404</h1>

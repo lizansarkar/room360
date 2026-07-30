@@ -36,6 +36,7 @@ const router = createBrowserRouter(
       <Route path="/room/:id" element={<RoomDetails />} />
       <Route path="/room/:id/tour" element={<Room360Tour />} />
       <Route path="/tour" element={<HotelTour />} />
+      <Route path="/category/hotel" element={<HotelTour />} />
       <Route path="*" element={<NotFound />} />
     </Route>,
   ),

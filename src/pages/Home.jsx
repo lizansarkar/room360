@@ -1,8 +1,13 @@
+import { useEffect } from "react";
 import { Link } from "react-router";
 import Button from "../components/ui/Button";
 import { categories } from "../data/rooms";
 
 export default function Home() {
+  useEffect(() => {
+    document.title = "Hotel360 — Virtual Tour Experience";
+  }, []);
+
   return (
     <section className="flex flex-1 flex-col items-center justify-center px-4 py-12 sm:py-20">
       {/* Hero Section */}

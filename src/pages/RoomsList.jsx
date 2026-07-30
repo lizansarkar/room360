@@ -1,8 +1,13 @@
+import { useEffect } from "react";
 import { Link } from "react-router";
 import RoomCard from "../components/ui/RoomCard";
 import { rooms, categories } from "../data/rooms";
 
 export default function RoomsList() {
+  useEffect(() => {
+    document.title = "All Rooms — Hotel360";
+  }, []);
+
   return (
     <section className="flex flex-1 flex-col px-4 py-8">
       {/* Header */}
